@@ -224,22 +224,12 @@ def test_legacy_provider_auth_route_requires_admin(monkeypatch: pytest.MonkeyPat
     provider.configure.assert_called_once()
 
 
-def test_onboarding_configuration_requires_admin():
-    # Onboarding writes model credentials and the default model, which members may not change.
+def test_onboarding_status_and_preference_require_admin():
     from aegisops.server.routes.onboarding import router
 
-    payload = {
-        "region": "cn",
-        "use_threatbook_model": False,
-    }
     member = _user_client(router, prefix="/api/onboarding", role="member")
-    assert member.post("/api/onboarding/validate", json=payload).status_code == 403
-    assert member.post("/api/onboarding/apply", json=payload).status_code == 403
-
-    admin = _user_client(router, prefix="/api/onboarding", role="admin")
-    assert admin.post("/api/onboarding/validate", json=payload).status_code == 200
-    # Nothing to apply without a model or key, so the admin gets the validation error.
-    assert admin.post("/api/onboarding/apply", json=payload).status_code == 400
+    assert member.get("/api/onboarding/status").status_code == 403
+    assert member.post("/api/onboarding/dismiss").status_code == 403
 
 
 def test_mcp_credential_and_threatbook_configuration_require_admin():

@@ -8,15 +8,21 @@
 
 一套连接模型、智能体、工作流与安全运营场景的开源工作台。
 
+**AegisOps 是基于 [Flocks（AgentFlocks/flocks）](https://github.com/AgentFlocks/flocks) 的独立二次开发项目，不是 Flocks 官方发行版。** 感谢 Flocks 项目及其贡献者；本仓库保留上游 [Apache License 2.0](LICENSE.txt)。
+
 [![Release](https://img.shields.io/github/v/release/knot07/AegisOps?color=729b4f)](https://github.com/knot07/AegisOps/releases/latest)
 [![License](https://img.shields.io/badge/License-Apache--2.0-blue)](LICENSE.txt)
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB)](pyproject.toml)
 
-[下载部署](https://github.com/knot07/AegisOps/releases/latest) · [部署与操作](DEPLOY.md) · [Windows 安装](WINDOWS.md) · [本次更新](docs/CHANGELOG-2026.11.26.md) · [页面导览](#页面导览)
+[下载部署](https://github.com/knot07/AegisOps/releases/latest) · [部署与操作](DEPLOY.md) · [Windows 安装](WINDOWS.md) · [本次更新](docs/CHANGELOG-2026.11.30.md) · [页面导览](#页面导览)
 
 </div>
 
 ![AegisOps 工作台首页](docs/images/2026.11.26/dashboard-30-days.png)
+
+## 2026.11.30：及时补丁
+
+修复已知问题。
 
 ## 2026.11.26：日期联动与深色体验修复
 
@@ -84,9 +90,9 @@ Release 保持三个主包，另外提供 SHA-256 校验清单：
 
 | 下载 | 适用环境 | 使用方式 |
 | --- | --- | --- |
-| [Windows x64](https://github.com/knot07/AegisOps/releases/download/v2026.11.26/AegisOps-2026.11.26-Windows-x64.zip) | Windows 10/11 x64 | 解压到可写目录，双击 `start.cmd`；首次需联网下载主要依赖，完成后复用本地环境 |
-| [Linux](https://github.com/knot07/AegisOps/releases/download/v2026.11.26/AegisOps-2026.11.26-Linux.zip) | Linux / WSL2 / Docker | `bash install.sh`，或按部署手册启动 Docker Compose |
-| [源码](https://github.com/knot07/AegisOps/releases/download/v2026.11.26/AegisOps-2026.11.26-Source.zip) | 二次开发与自定义构建 | 包含源码、已构建前端、插件与部署脚本 |
+| [Windows x64](https://github.com/knot07/AegisOps/releases/download/v2026.11.30/AegisOps-2026.11.30-Windows-x64.zip) | Windows 10/11 x64 | 解压到可写目录，双击 `start.cmd`；首次需联网下载主要依赖，完成后复用本地环境 |
+| [Linux](https://github.com/knot07/AegisOps/releases/download/v2026.11.30/AegisOps-2026.11.30-Linux.zip) | Linux / WSL2 / Docker | `bash install.sh`，或按部署手册启动 Docker Compose |
+| [源码](https://github.com/knot07/AegisOps/releases/download/v2026.11.30/AegisOps-2026.11.30-Source.zip) | 二次开发与自定义构建 | 包含源码、已构建前端、插件与部署脚本 |
 
 Linux 与源码包使用同一套核心文件。主包均不包含 REA、Ghidra 或 JDK 离线环境。Windows 保留基础 Python、Git 和微软运行库安装器，其余主要依赖首次自动安装到项目私有目录，不改动系统 Python。
 

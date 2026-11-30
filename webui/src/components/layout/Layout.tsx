@@ -161,8 +161,7 @@ export default function Layout({ contentRoutes = appContentRoutes }: LayoutProps
   const isHome = location.pathname === '/';
   const [showOnboarding, setShowOnboarding] = useState(false);
   const onboardingCheckGeneration = useRef(0);
-  // Onboarding writes model credentials and the default model, so only admins get it
-  // (and a session that drops to member does not keep the dialog).
+  // The first-run guide leads to administrator-only model configuration.
   const canOnboard = user?.role === 'admin';
   const onboardingOpen = showOnboarding && canOnboard;
   const [openedNotification, setOpenedNotification] = useState<UserNotification | null>(null);
