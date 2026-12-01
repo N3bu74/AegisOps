@@ -18,6 +18,12 @@
 
 </div>
 
+## 产品演示
+
+https://github.com/user-attachments/assets/5eb67043-25b8-4cc0-8007-a2400ffd946b
+
+41 秒动态演示：登录与首页、Atlas Worker、工作流节点诊断、应急响应和漏洞运营。
+
 ![AegisOps 工作台首页](docs/images/2026.11.26/dashboard-30-days.png)
 
 ## 2026.11.30：及时补丁
